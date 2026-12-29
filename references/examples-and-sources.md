@@ -43,4 +43,4 @@
   - [Лайфхак для разработчиков семейств](https://muratovbim.pro/blog/revit-layfkhak_dlya_razrabotchikov_semeystv/)
   - [Горячие клавиши в редакторе семейств](https://muratovbim.pro/blog/revit-goryachie_klavishi_v_redaktore_semeystv/)
   - Разделы блога по соединителям трубопроводов/воздуховодов, типам деталей (`Part Types`), настройкам трассировки (`Routing Preferences`), разделению систем, углам поворота и опорным плоскостям (`IsReference`).
-- **Практика Revit MCP:** «Проходка Гусак» (Revit 2023), муфта Грувлок LOD 400 (Revit 2023 / 2025).
+- **Практика Revit API:** «Проходка Гусак» (Revit 2023), профили `CITRUS_Parameters ИОС.xlsx`.

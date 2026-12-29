@@ -40,7 +40,7 @@
 После добавления откройте новый чат — скилл начнёт применяться автоматически при задачах по семействам ИОС (в начале ответа появится метка `[Скилл: Revit ИОС]`).
 
 ### Работа напрямую с Revit
-Скилл полезен **как база знаний и чек-лист** при ручной сборке семейств, а в связке с **Revit MCP** (`execute_csharp`) позволяет автоматически строить геометрию, параметры, таблицы выбора CSV и коннекторы прямо в открытом Revit (**проверено на Revit 2023 и Revit 2025**).
+Скилл полезен **как база знаний и чек-лист** при ручной сборке семейств, а в связке с кодовым доступом к **Revit API** (например, через [Revit SEP](https://github.com/MEP-Core/Skill-Execution-Protocol) или другой C#-раннер) позволяет автоматически строить геометрию, параметры, таблицы выбора CSV и коннекторы прямо в открытом Revit (**проверено на Revit 2021, Revit 2023 и Revit 2025**).
 
 ---
 
@@ -62,5 +62,5 @@
 | [`references/parameters-and-types.md`](./references/parameters-and-types.md) | Тип vs экземпляр, синтаксис формул, общие параметры ADSK/ФОП, CSV-таблицы выбора (`size_lookup`), каталоги `.txt`, вложенные семейства |
 | [`references/hosting-planes-rotation-ugo.md`](./references/hosting-planes-rotation-ugo.md) | Основы размещения, опорные плоскости (`IsReference`), стабильное вращение, уровни детализации (`Coarse`/`Medium`/`Fine`) и УГО |
 | [`references/materials-tags-schedules.md`](./references/materials-tags-schedules.md) | Материалы, 3D/2D-штриховки (`HLR`), марки, спецификации и фильтры |
-| [`references/revit-api-recipes.md`](./references/revit-api-recipes.md) | Проверенные C#-рецепты для Revit API / MCP: геометрия, размеры-ограничения, импорт CSV, `ConnectorElement`, `CombineElements`, частые ошибки |
+| [`references/revit-api-recipes.md`](./references/revit-api-recipes.md) | Проверенные C#-рецепты для Revit API: геометрия, размеры-ограничения, импорт CSV, `ConnectorElement`, `CombineElements`, частые ошибки |
 | [`references/examples-and-sources.md`](./references/examples-and-sources.md) | Разбор практического примера («Проходка Гусак») и список первоисточников |

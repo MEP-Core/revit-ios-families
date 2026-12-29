@@ -1,6 +1,6 @@
-# Revit API / MCP: проверенные рецепты для семейств (C#)
+# Revit API: проверенные рецепты для семейств (C#)
 
-Проверено в Revit 2023 (семейство «Проходка Гусак», `FamilyManager`/`FamilyItemFactory`) и Revit 2025 (материалы/штриховки). В MCP-скрипте (`execute_csharp`) доступны `context.Doc`, `context.App.Application`, `doc.FamilyManager` (`fm`), `doc.FamilyCreate`. Пиши C#-тело скрипта; классы объявлять нельзя; локальные функции можно; **опечатки вроде `getBoundingBox` → компиляция падает** (правильно `get_BoundingBox`).
+Проверено в Revit 2021–2023 (семейства ИОС, `FamilyManager`/`FamilyItemFactory`) и Revit 2025 (материалы/штриховки). В C#-скрипте Revit API доступны текущий документ (`Doc` / `doc`), приложение (`App` / `doc.Application`), `doc.FamilyManager` (`fm`), `doc.FamilyCreate`. Пиши тело скрипта; локальные функции разрешены; **опечатки вроде `getBoundingBox` → компиляция падает** (правильно `get_BoundingBox`).
 
 ## 1. Единицы и базовые факты
 ```csharp
@@ -44,7 +44,7 @@ fm.CurrentType = ft; fm.RenameCurrentType("ПГ 25 (Тип 1)");
 
 ## 3. Общие параметры из ФОП (по GUID)
 ```csharp
-var app = context.App.Application;
+var app = doc.Application;
 var defs = new Dictionary<string, ExternalDefinition>();
 var defFile = app.OpenSharedParameterFile(); // путь: app.SharedParametersFilename
 foreach (var g in defFile.Groups)
@@ -118,7 +118,7 @@ Revolution rev = doc.FamilyCreate.NewRevolution(true, arr2, spH, axis, Math.PI, 
 
 ### Проверка параметризации (обязательна)
 - Сменить тип/параметр → сверить `bbox` тел с ожидаемым; затем вернуть обратно.
-- `bbox` тора/скруглений из-за тесселяции может недотягивать ~1–2 мм (398,6 вместо 400) — допуск 2 мм; для сверки формы надёжнее экспорт вида (`export_view_image`).
+- `bbox` тора/скруглений из-за тесселяции может недотягивать ~1–2 мм (398,6 вместо 400) — допуск 2 мм; для сверки формы надёжнее экспорт вида в PNG (`Document.ExportImage` или 3D-превью).
 - После серии изменений: `foreach (Dimension d in ...) if (d.FamilyLabel != null) ...` — убедиться, что размеры живы.
 
 ## 6. Типовой порядок сборки семейства (как в «Проходке Гусак»)
@@ -245,7 +245,7 @@ if (v3d.TemporaryViewModes.IsValidState(PreviewFamilyVisibilityMode.On))
    - **Рассинхрон параметров `.txt` и `.rfa`:** если в `.rfa` выключен источник света (`LightFamily.GetLightFamily(fdoc)` бросает `ArgumentException`), столбцы `Световой поток`, `Мощность`, `Исходная цветовая температура` в `.txt` выдают предупреждения; отсутствующий пользовательский параметр из `.txt` нужно добавить в `.rfa`.
    - **Параметры под формулами-константами:** текстовые параметры (`Описание`, `IP Class` и т.п.), заданные в `.rfa` строковой формулой, не ломают загрузку, но каталог `.txt` не может их переопределить.
 
-3. **Обязательный автотест светильников в проекте (`execute_csharp`):**
+3. **Обязательный автотест светильников в проекте (C# / Revit API):**
    - Обычный `LoadFamilySymbol` может вернуть `true` даже при скрытой ошибке формирования типа.
    - Проверять загрузку **нескольких типоразмеров с разными габаритами** (`##LENGTH##`) из каждого `.txt` внутри откатываемой транзакции: подписка на `app.FailuresProcessing` → `Doc.LoadFamilySymbol(rfaPath, typeName, out sym)` → `sym.Activate()` → размещение (для non-hosted) → `Doc.Regenerate()`.
    - Критерий приёмки: **`0 Error`, `0 Warning`, `0 Dialogs`**; после пересохранения `.rfa` в целевой версии Revit удалять резервные файлы `*.000x.rfa`.

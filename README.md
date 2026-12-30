@@ -58,9 +58,9 @@
 | Файл | Назначение |
 |---|---|
 | [`SKILL.md`](./SKILL.md) | Главный рабочий процесс, ключевые правила ИОС и чек-листы перед сдачей семейства |
-| [`references/mep-connectors-and-routing.md`](./references/mep-connectors-and-routing.md) | Трубные/воздуховодные соединители, потоки, КМС/потери давления, `Part Types`, настройки трассировки и разделение систем |
-| [`references/parameters-and-types.md`](./references/parameters-and-types.md) | Тип vs экземпляр, синтаксис формул, общие параметры ADSK/ФОП, CSV-таблицы выбора (`size_lookup`), каталоги `.txt`, вложенные семейства |
-| [`references/hosting-planes-rotation-ugo.md`](./references/hosting-planes-rotation-ugo.md) | Основы размещения, опорные плоскости (`IsReference`), стабильное вращение, уровни детализации (`Coarse`/`Medium`/`Fine`) и УГО |
+| [`references/mep-connectors-and-routing.md`](./references/mep-connectors-and-routing.md) | Трубные/воздуховодные соединители, потоки, КМС/потери давления, `Part Types`, настройки трассировки, разделение и именование систем, скрытие соединителей |
+| [`references/parameters-and-types.md`](./references/parameters-and-types.md) | Тип vs экземпляр, синтаксис формул, общие параметры ADSK/ФОП и сортировка комплектов, CSV-таблицы выбора (`size_lookup`), каталоги `.txt` и диагностика их ошибок, вложенные семейства |
+| [`references/hosting-planes-rotation-ugo.md`](./references/hosting-planes-rotation-ugo.md) | Основы размещения, опорные плоскости (`IsReference`), стабильное вращение, ручки управления, вырезаемость категорий, уровни детализации (`Coarse`/`Medium`/`Fine`) и УГО |
 | [`references/materials-tags-schedules.md`](./references/materials-tags-schedules.md) | Материалы, 3D/2D-штриховки (`HLR`), марки, спецификации и фильтры |
 | [`references/revit-api-recipes.md`](./references/revit-api-recipes.md) | Проверенные C#-рецепты для Revit API: геометрия, размеры-ограничения, импорт CSV, `ConnectorElement`, `CombineElements`, частые ошибки |
 | [`references/examples-and-sources.md`](./references/examples-and-sources.md) | Разбор практического примера («Проходка Гусак») и список первоисточников |

@@ -58,9 +58,9 @@
 | Файл | Назначение |
 |---|---|
 | [`SKILL.md`](./SKILL.md) | Главный рабочий процесс, ключевые правила ИОС и чек-листы перед сдачей семейства |
-| [`references/mep-connectors-and-routing.md`](./references/mep-connectors-and-routing.md) | Трубные/воздуховодные соединители, потоки, КМС/потери давления, `Part Types`, настройки трассировки, разделение и именование систем, скрытие соединителей |
-| [`references/parameters-and-types.md`](./references/parameters-and-types.md) | Тип vs экземпляр, синтаксис формул, общие параметры ADSK/ФОП и сортировка комплектов, CSV-таблицы выбора (`size_lookup`), каталоги `.txt` и диагностика их ошибок, вложенные семейства |
-| [`references/hosting-planes-rotation-ugo.md`](./references/hosting-planes-rotation-ugo.md) | Основы размещения, опорные плоскости (`IsReference`), стабильное вращение, ручки управления, вырезаемость категорий, уровни детализации (`Coarse`/`Medium`/`Fine`) и УГО |
-| [`references/materials-tags-schedules.md`](./references/materials-tags-schedules.md) | Материалы, 3D/2D-штриховки (`HLR`), марки, спецификации и фильтры |
+| [`references/mep-connectors-and-routing.md`](./references/mep-connectors-and-routing.md) | Категории ОВ/ВК и исключения, `Part Types` и защита трассировки, радиус vs диаметр (`-609.6`), таблица дюймовых/медных диаметров, потоки, `Kv(s)`/КМС, пресеты соединителей ОВ/ВК/ЭОМ, разделение и скрытие соединителей |
+| [`references/parameters-and-types.md`](./references/parameters-and-types.md) | Тип vs экземпляр, раскладка по 21 группе ADSK, правило массы ГОСТ (25 кг), защита от дурака (`Model Text`), выбор «типы / CSV / каталог `.txt`», диагностика CSV/TXT, вложенные и пустышки |
+| [`references/hosting-planes-rotation-ugo.md`](./references/hosting-planes-rotation-ugo.md) | Основы размещения (без грани vs грань), 10 классов точек вставки, правила геометрии и опорных плоскостей, вращение, ручки, вырезаемость, 8 подкатегорий, зоны обслуживания, матрица детализации и 5 способов УГО (в т.ч. трубы с уклоном) |
+| [`references/materials-tags-schedules.md`](./references/materials-tags-schedules.md) | Стандарт материалов (`RGB_RAL XXXX`, `ADSK_Материал`), 3D/2D-штриховки (`HLR`), марки, спецификации, фильтры и целевой вес `.rfa` |
 | [`references/revit-api-recipes.md`](./references/revit-api-recipes.md) | Проверенные C#-рецепты для Revit API: геометрия, размеры-ограничения, импорт CSV, `ConnectorElement`, `CombineElements`, частые ошибки |
 | [`references/examples-and-sources.md`](./references/examples-and-sources.md) | Разбор практического примера («Проходка Гусак») и список первоисточников |

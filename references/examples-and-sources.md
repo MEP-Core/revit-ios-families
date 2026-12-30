@@ -28,7 +28,7 @@
 
 ## 2. Источники (ИОС)
 
-- **Блог Вадима Муратова** (`muratovbim.pro`) и **[Манифест разработчика семейств для ОВ, ВК, ТМ](https://muratovbim.pro/manifest/)**:
+- **Материалы по разработке инженерных семейств ИОС (`muratovbim.pro`):**
   - [Понятия типа и экземпляра](https://muratovbim.pro/blog/revit-ponyatiya_tipa_i_ekzemplyara/)
   - [Как писать формулы](https://muratovbim.pro/blog/revit-kak_pisat_formuly/)
   - [Файл общих параметров (ФОП)](https://muratovbim.pro/blog/revit-fayl_obschikh_parametrov/)
